@@ -23,7 +23,7 @@ def main():
         model, images, features, epochs=800
     )
 
-    torch.save(model.state_dict(), "models/full_800.pth")
+    torch.save(model.state_dict(), "models/full_800_rotation.pth")
 
 
 if __name__ == "__main__":

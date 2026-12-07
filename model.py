@@ -10,7 +10,7 @@ class ArtModel(nn.Module):
     def __init__(self):
         super().__init__()
 
-        input_dim = 2 ** N_QUBITS + len(CLASSES)
+        input_dim = 2 ** N_QUBITS + len(CLASSES) + 5
 
         self.fc = nn.Sequential(
             nn.Linear(input_dim, 256),
