@@ -12,7 +12,7 @@ def generate_images():
     model = ArtModel()
 
     model.load_state_dict(
-        torch.load("fruits_model.pth", map_location="cpu",
+        torch.load("models/full_800.pth", map_location="cpu",
                    weights_only=True)
     )
 

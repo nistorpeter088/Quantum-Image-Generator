@@ -20,10 +20,10 @@ def main():
     model = ArtModel()
 
     model = train_model(
-        model, images, features, epochs=400
+        model, images, features, epochs=800
     )
 
-    torch.save(model.state_dict(), "fruits_model.pth")
+    torch.save(model.state_dict(), "models/full_800.pth")
 
 
 if __name__ == "__main__":
